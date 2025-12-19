@@ -1,4 +1,4 @@
-# 🎂 Long Distance Birthday Cake (React + TypeScript)
+# 🎂 Long Distance Birthday Cake
 
 An interactive **cute SVG birthday cake** built with **React + TypeScript** where:
 
@@ -56,7 +56,7 @@ Perfect for **long-distance birthday surprises** ❤️
 
 ## 🛠️ Tech Stack
 
-- **React**
+- **Nextjs**
 - **TypeScript**
 - **Tailwind CSS**
 - **SVG**
