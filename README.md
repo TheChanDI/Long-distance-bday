@@ -1,36 +1,72 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎂 Long Distance Birthday Cake (React + TypeScript)
 
-## Getting Started
+An interactive **cute SVG birthday cake** built with **React + TypeScript** where:
 
-First, run the development server:
+- 🕯️ Candles flicker gently
+- 🎙️ You can **blow into the microphone** to blow out the candles
+- 🎉 A **full-page popping confetti explosion** celebrates the moment
+- 🔊 A **confetti pop sound** plays for a satisfying effect
+
+Perfect for **long-distance birthday surprises** ❤️
+
+---
+
+## ✨ Features
+
+- 🎨 Cute, scalable **SVG cake**
+- 🕯️ Multiple animated candles
+- 🎙️ **Microphone blow detection** (Web Audio API)
+- 💨 Candles extinguish naturally on blow
+- 🎉 **Full-screen confetti popping animation**
+- 🔊 Confetti **pop sound**
+- ♿ Respects `prefers-reduced-motion`
+- ⚡ Lightweight & client-side only
+
+---
+
+## 🧠 How It Works
+
+### 1️⃣ Candle & Cake (SVG)
+
+- Cake and candles are built entirely with SVG
+- Flames use **soft CSS animations** for realistic flicker
+- Candles turn into smoke when blown out
+
+### 2️⃣ Blow Detection (Microphone)
+
+- Uses the **Web Audio API**
+- Listens to microphone input
+- Detects a short burst of air (“blow”) using RMS volume
+- Triggers candle extinguish
+
+> ⚠️ Requires user microphone permission
+
+### 3️⃣ Confetti Explosion
+
+- Powered by `canvas-confetti`
+- Full-page **popping confetti effect**
+- Multiple bursts for a “POP!” celebration feel
+
+### 4️⃣ Sound Effect
+
+- A short **confetti pop sound** plays when candles go out
+- Triggered together with the confetti
+
+---
+
+## 🛠️ Tech Stack
+
+- **React**
+- **TypeScript**
+- **Tailwind CSS**
+- **SVG**
+- **Web Audio API**
+- **canvas-confetti**
+
+---
+
+## 📦 Installation
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
 ```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
